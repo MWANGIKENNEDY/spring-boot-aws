@@ -1,0 +1,12 @@
+### Upload File
+POST http://localhost:8080/upload
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="test.txt"
+
+Hello from Spring Boot S3!
+--WebAppBoundary--
+
+### Download File
+GET http://localhost:8080/download/test.txt
